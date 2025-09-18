@@ -1,0 +1,7 @@
+1. Se descargan atreves de modo recovery los archivos SAM y SYSTEM.
+2. Se instala por consola un wsl(Windows subsistem for linux).
+3. Se instala una distro de Ubuntu.
+4. Se descarga la SAMDUBP2 para poder sacar los códigos NTLM de los anteriores archivos.
+5. Se crea un diccionario, puede ser manual o por Python (generadorDiccionario).
+6. Se comparan los dos archivos con programa comparar.
+7. Se obtiene resultado con coincidencias.
